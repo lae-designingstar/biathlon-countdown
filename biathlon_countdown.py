@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 
 CALENDAR_URL = "https://www.biathlonworld.com/calendar"
-TIMEZONE = ZoneInfo("Europe/Helsinki")
+TIMEZONE = ZoneInfo("Europe/Vienna")
 STATE_FILE = Path("countdown_state.json")
 
 WEBHOOK_URL = os.environ["DISCORD_WEBHOOK_URL"]
