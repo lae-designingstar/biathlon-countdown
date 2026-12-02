@@ -108,7 +108,7 @@ def make_message(event):
     return (
         "🎯 **BIATHLON WORLD CUP COUNTDOWN**\n\n"
         f"📍 **{event['location']}**\n"
-        f"🏁 Season starts <t:{timestamp}:R>\n"
+        f"🏁 Next step starts <t:{timestamp}:R>\n"
         f"🗓️ <t:{timestamp}:D>\n\n"
         f"[Official IBU calendar]({event['url']})"
     )
